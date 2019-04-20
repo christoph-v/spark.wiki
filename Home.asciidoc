@@ -1,3 +1,14 @@
-Welcome to the spark wiki!
+# SP-ARK WIKI Home Page
 
-This is under construction!
+Welcome to the SP-ARK WIKI.
+
+In this WIKI it will be tried to explain some more involved topics of the SP-ARK, which cannot be explained in the README.md at the root folder of the repository ([http://github.com/christoph-v/spark](SP-ARK)).
+
+Our first page explains the "Operational Paradigm" of the Network Sensor, as we think to understand it.
+
+Note: The Network Sensor is being developed and specified by the [http://www.web3d.org](Web3D Consortium). We are trying to keep our stuff at the SP-ARK up to date in a reliable way, however - since errors can happen - the information at the link above takes precedence over the information at the SP-ARK.
+
+Link to first page missing still
+
+Have fun
+Yours Christoph
