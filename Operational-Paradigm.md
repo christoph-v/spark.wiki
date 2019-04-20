@@ -18,7 +18,7 @@ The following figure explains the parts of an example scene (containing just one
 
 ![Operational Paradigm of a Network Sensor](https://github.com/christoph-v/spark/blob/master/wiki-resources/figures/Operating-Paradigm-NS.jpg)
 
-The scene author (blue) has retrieved a model from a model author (red) and must now connect the model with the Network Sensor Infrastructure.
+The scene author (blue) has retrieved a model from a model author (green) and must now connect the model with the Network Sensor Infrastructure.
 
 Therefore he uses the CNSI (Common Network Sensor Interface) - e.g. with some fields like SFNode connection, SFString streamName or SFString sensorId - and the NSII (Network Sensor Infrastructure Interface) - e.g. with some fields like MFString tryLogin, MFNode addAvatar or SFInt32 sessionIdLeft - in order to
 
@@ -28,6 +28,6 @@ Therefore he uses the CNSI (Common Network Sensor Interface) - e.g. with some fi
 4. initialize all network sensors within the scene instance
 5. and so on
 
-The SNSI (Specific Network Sensor Interface) should be handled completely within the model and by employing the HNSI (Hidden Network Sensor Interface), handling the Use Cases described in the above section.
+The SNSI (Specific Network Sensor Interface) should be handled completely within the model and by employing the HNSI (Hidden Network Sensor Interface), handling the Use Cases described in the section above.
 
 The scene author (blue) is *not interested* to know all the details of the SNSI the model author (red) is involved with.
