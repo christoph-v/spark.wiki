@@ -2,7 +2,7 @@
 
 Welcome to the SP-ARK WIKI.
 
-In this WIKI it will be tried to explain some more involved topics of the SP-ARK, which cannot be explained in the README.md at the root folder of the repository of the <a href="https://github.com/christoph-v/spark">SP-ARK</a>.
+In this WIKI it will be tried to explain some more involved topics of the SP-ARK, which cannot be explained in the README.md at the root folder of the repository of the ![SP-ARK](https://github.com/christoph-v/spark).
 
 Our first page explains the "Operational Paradigm" of the Network Sensor, as we think to understand it.
 
