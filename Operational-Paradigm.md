@@ -6,7 +6,7 @@ A Network Sensor can be described as an X3D Node that can be used in X3D scenes 
 
 1. Event Distribution
 2. (Re-)Setting States
-3. Server Side Caluclations
+3. Server Side Calculations
 4. Client Side Calculations
 5. and so on
 
