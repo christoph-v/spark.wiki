@@ -6,9 +6,9 @@ In this WIKI it will be tried to explain some more involved topics of the SP-ARK
 
 Our first page explains the "Operational Paradigm" of the Network Sensor, as we think to understand it.
 
-Note: The Network Sensor is being developed and specified by the [Web3D Consortium](https://www.web3d.org). We are trying to keep our stuff at the SP-ARK up to date in a reliable way, however - since errors can happen - the information at the link above takes precedence over the information at the SP-ARK.
+[Page: Operational Paradigm of the Network Sensor](Operational-Paradigm)
 
-Link to first page missing still
+> Note: The Network Sensor is being developed and specified by the [Web3D Consortium](https://www.web3d.org). We are trying to keep our stuff at the SP-ARK up to date in a reliable way, however - since errors can happen - the information at the link above takes precedence over the information at the SP-ARK.
 
 Have fun
 Yours Christoph
