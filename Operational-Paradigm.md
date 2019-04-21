@@ -1,4 +1,4 @@
-# Operational Paradigm of a Network Sensor
+# Basic Operational Paradigm of a Network Sensor
 
 ## Use Cases
 
@@ -30,4 +30,4 @@ Therefore he uses the CNSI (Common Network Sensor Interface) - e.g. with some fi
 
 The SNSI (Specific Network Sensor Interface) should be handled completely within the model and by employing the HNSI (Hidden Network Sensor Interface), handling the Use Cases described in the section above.
 
-The scene author (blue) is *not interested* to know all the details of the SNSI the model author (red) is involved with.
+The scene author (blue) is *not interested* to know all the details of the SNSI the model author (green) is involved with.
