@@ -1,6 +1,6 @@
 # Basic Operational Paradigm of a Network Sensor
 
-## Operational Use Cases
+## 1. Operational Use Cases
 
 A Network Sensor can be described as an X3D Node that can be used in X3D scenes to achieve network connectivity for following *Operational Use Cases*:
 
@@ -12,13 +12,13 @@ A Network Sensor can be described as an X3D Node that can be used in X3D scenes 
 
 Please refer to [Following Slideset](https://github.com/christoph-v/spark/blob/master/3rd-party-input/SrrTrains-v0.01/TechnicalSummary/Sms3DWeb_20180610.pdf) for details.
 
-## Example Scene Using a Network Sensor
+## 2. Example Scene Using a Network Sensor
 
 The following figure explains the parts of an example scene containing just one model and nothing else. The model contains a Network Sensor in turn.
 
 ![Operational Paradigm of a Network Sensor](https://github.com/christoph-v/spark/blob/master/wiki-resources/figures/Operating-Paradigm-NS.jpg)
 
-### Common Interface (Example)
+### 2.1. Common Interface (Example)
 
 The scene author (blue) has retrieved a model from a model author (green) and must now connect the model with the Network Sensor Infrastructure.
 
@@ -30,13 +30,13 @@ Therefore he uses the CNSI (Common Network Sensor Interface) - e.g. with some fi
 4. initialize all network sensors within the scene instance
 5. and so on
 
-### Specific Interface (Example)
+### 2.2. Specific Interface (Example)
 
 The SNSI (Specific Network Sensor Interface) should - in this case - be handled completely within the model and by employing the HNSI (Hidden Network Sensor Interface), handling the Operational Use Cases described in the section above.
 
 The scene author (blue) is *not interested* to know all the details of the SNSI the model author (green) is involved with.
 
-## Conclusions from the Example (to be consolidated)
+## 3. Conclusions from the Example (to be consolidated)
 
 1. Every Network Sensor implementation MUST employ a HNSI to connect the Network Sensors with the Network Sensor Infrastructure (in particular with the Network Connection(s)) for the *Operational Use Cases*
 2. The HNSI MUST be invisible outside the Network Sensor and the Network Sensor Infrastructure
