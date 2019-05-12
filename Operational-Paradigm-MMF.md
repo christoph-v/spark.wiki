@@ -9,7 +9,7 @@ The Native Network Sensors are WRAPPED by X3D prototypes. Those X3D Prototypes a
 - Module Coordinator
 - MIDAS Objects
 
-![MMF Operational Paradigm of a Network Sensor](https://github.com/christoph-v/spark/blob/master/wiki-resources/figures/MMF-Operating-Paradigm-NS.jpg)
+![MMF Operational Paradigm of a Network Sensor](https://github.com/christoph-v/spark/blob/master/wiki-resources/figures/MMF-Paradigm-NS.jpg)
 
 ## 1.1 The Interfaces Introduced by the MMF Paradigm
 
