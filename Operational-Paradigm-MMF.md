@@ -19,3 +19,18 @@ The Native Network Sensors are WRAPPED by X3D prototypes. Those X3D Prototypes a
 ## 1.2 MIDAS Objects
 
 MIDAS = Multiuser Interactivity Driven Animation and Simulation
+
+# 2. Examples
+
+## 2.1 Multilevel Ego Shooter (Single User Mode)
+
+Modules = level 1, level 2, level 3, ...
+Only one module at a time
+
+## 2.2 Multiuser Railway Simulation
+
+module 1 = City
+module 2 = Hills
+module 3 = Mountains
+
+Modules are loaded on demand. One scene instance might have loaded module 1 and 2, another scene instance might have loaded module 3, at the same time.
