@@ -1,4 +1,4 @@
-# 1. Model/Module/Frame (MMF) Paradigm of Operation
+# 1. Model/Module/Frame Paradigm of Operation
 
 With the page [Operational Paradigm](Operational-Paradigm) we have introduced the basic paradigm of how the Network Sensor should operate as how we think to understand it.
 
