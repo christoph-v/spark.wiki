@@ -2,9 +2,9 @@
 
 Welcome to the S&P-ARK WIKI.
 
-In this WIKI it will be tried to explain some more involved topics of the S&P-ARK, which cannot be explained in the README.md at the root folder of the repository of the [S&P-ARK](https://github.com/christoph-v/spark).
+In this WIKI we will try to explain some more involved topics of the S&P-ARK, which cannot be explained in the README.md at the root folder of the repository of the [S&P-ARK](https://github.com/christoph-v/spark).
 
-Our first page **explains the "Operational Paradigm" of the Network Sensor**, as we think to understand it.
+Our first WIKI page **explains the "Operational Paradigm" of the Network Sensor**, as we think to understand it.
 
 [Page: Operational Paradigm of the Network Sensor](Operational-Paradigm)
 
@@ -14,12 +14,19 @@ Additionally, we wrote down a **more sophisticated "Operational Paradigm" for Mu
 
 [Page: Operational Paradigm MMF](Operational-Paradigm-MMF)
 
-In spring 2019, we did a brainstorming about an "Application Layer Protocol" (let's call it ALP) and that it should be possible to be transported over any "Transport Protocol" - see
+In spring 2019, we did a brainstorming about an "Application Layer Protocol" (let's call it ALP) and about the fact that it should be able to be transported over any "Transport Protocol" - see (ESDP-BS)[https://github.com/christoph-v/spark/tree/master/3rd-party-input/esdp-bs]
 
-Another page is a **kind of TO DO list**. Just writing down some draft Ideas
+In December 2020, we wrote down a **few thoughts about the potential possibility to transport the ALP over SIP*) and RTP/RTCP**
+
+[Page: Transport of the ALP over RTP/TCP et. al.](Transport-RTP-et-al)
+
+Another page is a **kind of TO DO list**. Just writing down **some draft Ideas**
 
 [Page: Draft Ideas / Open Issues / Not yet planned](Draft-Ideas)
 
 Have fun
 
 Yours Christoph
+
+
+*) actually the thoughts are mainly abour RTP/RTCP. SIP is only an example and could be replaced or amended by other protocols like RTSP, XMPP, and similar.
