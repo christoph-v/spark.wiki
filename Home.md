@@ -14,9 +14,9 @@ Additionally, we wrote down a **more sophisticated "Operational Paradigm" for Mu
 
 [Page: Operational Paradigm MMF](Operational-Paradigm-MMF)
 
-In spring 2019, we did a brainstorming about an "Application Layer Protocol" (let's call it ALP) and about the fact that it should be able to be transported over any "Transport Protocol" - see [ESDP-BS](https://github.com/christoph-v/spark/tree/master/3rd-party-input/esdp-bs)
+In spring 2019, we did a **brainstorming about an "Application Layer Protocol"** (let's call it ALP) and about the fact that it should be able to be transported over any "Transport Protocol" - see [ESDP-BS](https://github.com/christoph-v/spark/tree/master/3rd-party-input/esdp-bs)
 
-In December 2020, we wrote down a **few thoughts about the potential possibility to transport the ALP over SIP*) and RTP/RTCP**
+In December 2020, we wrote down a **few thoughts about the potential possibility to transport the ALP over SIP and RTP/RTCP**
 
 [Page: Transport of the ALP over RTP/TCP et. al.](Transport-RTP-et-al)
 
@@ -27,6 +27,3 @@ Another page is a **kind of TO DO list**. Just writing down **some draft Ideas**
 Have fun
 
 Yours Christoph
-
-
-*) actually the thoughts are mainly abour RTP/RTCP. SIP is only an example and could be replaced or amended by other protocols like RTSP, XMPP, and similar.
