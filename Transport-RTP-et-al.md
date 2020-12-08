@@ -6,25 +6,29 @@ When thinking about the transport of the ALP over one of several transport archi
 
 come to ones mind:
 
-### General Transport Protocols (carry any data)
-* UDP
-* TCP
-* SCTP
+### General Transport Protocols *)
+carry any data
+* UDP - User Datagram Protocol (RFC 768 - STD 6)
+* TCP - Transmission Control Protocol (RFC 793 - STD 7)
+* SCTP - Stream Control Transmission Protocol (RFC 4960 - proposed standard)
 * ......
-### Protocols for Session Control (can carry disccrete user information in addition to call setup and maintenance)
-* SIP
-* XMPP
-* RTSP
+### Protocols for Session Control *)
+can carry discrete user data in addition to call setup and maintenance
+* SIP - Session Initiation Protocol (RFC 3261 - proposed standard)
+* XMPP - Extensible Messaging and Presence Protocol (RFC 6120 - proposed standard)
+* RTSP - Real-Time Streaming Protocol Version 2.0 (RFC 7826 - proposed standard)
 * ......
-### Protocols for the Media Plane (carry continuous or discrete media data from user to user)
-* MSRP
-* RTP/RTCP
+### Protocols for the Media Plane *)
+carry continuous or discrete media data
+* MSRP - Message Session Relay Protcol (RFC 4975 - proposed standard)
+* RTP/RTCP - A Transport Protocol for Real-Time Applications (RFC 3550 - STD 64)
 * ......
-### Architectures
-* 3GPP IMS Architecture
-* 3GPP Mission Critical Networks
+### Architectures *)
+* 3GPP IMS Architecture (ETSI TS 123 228)
+* 3GPP Mission Critical Networks (ETSI TS 123 280)
 * ......
 
+*) Hints for further items on these lists are gladly accepted
 **This Wiki Page describes the transport of the ALP over RTP/SCTP in the Media Plane**.
 
 The 3GPP IMS Architecture is taken as background and the SIP Protocol is taken as background, if topics are encountered that affect Session Control or the Architecture.
