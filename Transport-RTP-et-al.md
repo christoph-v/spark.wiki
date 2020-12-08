@@ -28,7 +28,8 @@ carry continuous or discrete media data
 * 3GPP Mission Critical Networks (ETSI TS 123 280)
 * ......
 
-*) Hints for further items on these lists are gladly accepted
+*) Hints for further items on these lists are gladly accepted.
+
 **This Wiki Page describes the transport of the ALP over RTP/SCTP in the Media Plane**.
 
 The 3GPP IMS Architecture is taken as background and the SIP Protocol is taken as background, if topics are encountered that affect Session Control or the Architecture.
