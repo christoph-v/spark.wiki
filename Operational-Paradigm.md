@@ -10,7 +10,7 @@ A Network Sensor can be described as an X3D Node that can be used in X3D scenes 
 4. Client Side Calculations
 5. and so on
 
-Please refer to [Following Slideset](https://github.com/christoph-v/spark/blob/master/3rd-party-input/SrrTrains-v0.01/TechnicalSummary/Sms3DWeb_20180610.pdf) for details.
+Please refer to [This Slideset](https://github.com/christoph-v/spark/blob/master/3rd-party-input/SrrTrains-v0.01/TechnicalSummary/Sms3DWeb_20180610.pdf) for details.
 
 ## 2. Example Scene Using a Network Sensor
 
