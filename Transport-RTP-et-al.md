@@ -12,7 +12,7 @@ carry any data
 * TCP - Transmission Control Protocol (RFC 793 - STD 7)
 * SCTP - Stream Control Transmission Protocol (RFC 4960 - proposed standard)
 * ......
-### Protocols for Session Control *)
+### Protocols for Session Control, Messaging and Presence *)
 can carry discrete user data in addition to call setup and maintenance
 * SIP - Session Initiation Protocol (RFC 3261 - proposed standard)
 * XMPP - Extensible Messaging and Presence Protocol (RFC 6120 - proposed standard)
@@ -36,4 +36,17 @@ The 3GPP IMS Architecture is taken as background and the SIP Protocol is taken a
 
 ## Multimedia Session, RTP Session, Multiuser Session
 
-tbd.
+Citing RFC 3550
+
+[...]Multimedia session: A set of concurrent RTP sessions among a
+      common group of participants.  For example, a videoconference
+      (which is a multimedia session) may contain an audio RTP session
+      and a video RTP session.
+
+   RTP session: An association among a set of participants
+      communicating with RTP. A participant may be involved in multiple
+      RTP sessions at the same time.  In a multimedia session, each
+      medium is typically carried in a separate RTP session with its own
+      RTCP packets unless the the encoding itself multiplexes multiple
+      media into a single data stream.[...]
+
