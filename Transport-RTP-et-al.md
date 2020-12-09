@@ -82,9 +82,9 @@ and it can be split into several "Functional Areas":
 2. (Downloading [Parts of] the Scene via http/https is considered an external function)
 3. Simulation Control (SSRC Management, Dynamically Adding/Removing Models or Scenery)
 4. Navigation Mode (Simulation of Avatar Models)
-a. Simulation of Models and Scenery without Persistent State (event-driven predefined animation and sound)
-b. Simulation of Models with Discrete Persistent State (state-changes every now and then, non-RT behaviour)
-c. Simulation of Models with (Quasi-)Continuous Persistent State (continuous state distribution, RT behaviour)
+5. Simulation of Models and Scenery without Persistent State (event-driven predefined animation and sound)
+6. Simulation of Models with Discrete Persistent State (state-changes every now and then, non-RT behaviour)
+7. Simulation of Models with (Quasi-)Continuous Persistent State (continuous state distribution, RT behaviour)
 
 Note: Functional Area 1. could be outsourced to an external control protocol like SIP or XMPP, if available.
 
