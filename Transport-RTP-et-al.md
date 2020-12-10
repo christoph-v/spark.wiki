@@ -111,6 +111,6 @@ Drawback:
 3. SCTP can transport RTCP packets (control data) in a secure way, ordered "per stream"
 4. SCTP can transmit multicast data for the continuous media transmission (U bit set)
 
-### Rough Architecture
+### Rough Architecture of ALP Transport
 
 ![Rough Architecture](https://github.com/christoph-v/spark/blob/master/wiki-resources/figures/ALP-over-RTP_SCTP.jpg)
