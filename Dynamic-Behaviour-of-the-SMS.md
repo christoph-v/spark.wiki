@@ -7,7 +7,7 @@ If you need an overview about the topic, please visit the [WIKI HOME PAGE](https
 The ALP has been outlined during a brainstorming in spring 2019 
 ([ALP Brainstorming](https://github.com/christoph-v/spark/tree/master/3rd-party-input/esdp-bs)).
 
-A suggestion for a used transport protocol is given at [Transport via RTP](Transport-ALP-via-RTP)
+A suggestion for a used transport protocol is given at [Transport via RTP](Transport-RTP-et-al)
 
 When thinking about the transport of the ALP over one of several transport architectures,
 
