@@ -1,6 +1,6 @@
-# This Page is DRAFT and needs SERIOUS REVIEW
+# This Page is DRAFT and Needs SERIOUS REVIEW
 
-# Dynamic Behaviour of the Multiuser Session (Driven by ALP)
+# ALP - Dynamic Behaviour of the Multiuser Session
 
 If you need an overview about the topic, please visit the [WIKI HOME PAGE](https://github.com/christoph-v/spark/wiki).
 
