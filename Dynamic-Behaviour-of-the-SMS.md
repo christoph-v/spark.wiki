@@ -17,9 +17,10 @@ We found that fact fact at the WIKI pages [Operational Paradigm](Operational-Par
 
 Now, when a model is contained in more than one scene instance, the model - and its contained Network Sensors - might act according to following modes of operation.
 
-[| ! Mode of Operation (MOO) !! Description                             !! Networking Behaviour 
+{| |+ Modes of Operation (as they are defined by the MibCore.x3d prototype of SrrTrains v0.01
+|- ! Mode of Operation (MOO) !! Description                             !! Networking Behaviour 
 |- | LOADED                  || Model has been loaded from the 3DWeb    || no traffic
-|- | detached (initialized)  || Model has been initialized or detached  || no traffic             |]
+|- | detached (initialized)  || Model has been initialized or detached  || no traffic             |}
 
 
 
