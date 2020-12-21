@@ -11,15 +11,17 @@ A suggestion for a transport protocol to be used is given at [Transport via RTP]
 
 ## Definition of the MOOs (Modes of Operation)
 
-We found the fact that models can contain Network Sensors for the calulation of simulation relevant values (states and events for MIDAS - Multiuser Interactivity Driven States and Events) and for the purpose of exchanging those states and events among scene instances.
+We found the fact that models can contain Network Sensors for the calulation of simulation relevant values (states and events for MIDAS - Multiuser Interactivity Driven Animation and Simulation) and for the purpose of exchanging those states and events among scene instances.
 
-We found that fact fact at the WIKI pages [Operational Paradigm](Operational-Paradigm) and [Improved Operational Paradigm (MMF)](Operational-Paradigm-MMF).
+We found that fact at the WIKI pages [Operational Paradigm](Operational-Paradigm) and [Improved Operational Paradigm (MMF)](Operational-Paradigm-MMF).
 
 Now, when a model is contained in more than one scene instance, the model - and its contained Network Sensors - might act according to following modes of operation.
 
 {|
-|+ Modes of Operation (as they are defined by the MibCore.x3d prototype of SrrTrains v0.01
-|- ! Mode of Operation (MOO) !! Description                             !! Networking Behaviour 
+|+
+Modes of Operation (as they are defined by the MibCore.x3d prototype of SrrTrains v0.01
+|-
+! Mode of Operation (MOO) !! Description                             !! Networking Behaviour 
 |- | LOADED                  || Model has been loaded from the 3DWeb    || no traffic
 |- | detached (initialized)  || Model has been initialized or detached  || no traffic
 |}
