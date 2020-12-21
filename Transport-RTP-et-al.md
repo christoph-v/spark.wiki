@@ -7,6 +7,8 @@ If you need an overview about the topic, please visit the [WIKI HOME PAGE](https
 The ALP has been outlined during a brainstorming in spring 2019 
 ([ALP Brainstorming](https://github.com/christoph-v/spark/tree/master/3rd-party-input/esdp-bs)).
 
+A suggestion for dynamic behaviour of the ALP is given at [Dynamic Behaviour](Dynamic-Behaviour-of-the-SMS).
+
 When thinking about the transport of the ALP over one of several transport architectures,
 
 ## Some transport protocols
