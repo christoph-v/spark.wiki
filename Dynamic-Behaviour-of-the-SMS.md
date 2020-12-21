@@ -17,18 +17,19 @@ We found that fact at the WIKI pages [Operational Paradigm](Operational-Paradigm
 
 Now, when a model is contained in more than one scene instance, the model - and its contained Network Sensors - might act according to following modes of operation.
 
+
 {|
-!Mode of Operation (MOO)
+!Mode<br />of<br />Operation<br />(MOO)
 !Description
-!Networking Behaviour 
+!Networking<br />Behaviour 
 |-
 |LOADED
-|Model has been loaded from the 3DWeb
-|no traffic
+|Model<br />has<br />been<br />loaded<br />from<br />the<br />3DWeb
+|no<br />traffic
 |-
-|detached (initialized)
-|Model has been initialized or detached
-|no traffic
+|detached<br />(initialized)
+|Model<br />has<br />been<br />initialized<br />or<br />detached
+|no<br />traffic
 |}
 
 
