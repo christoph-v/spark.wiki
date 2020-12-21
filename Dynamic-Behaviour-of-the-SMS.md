@@ -9,7 +9,9 @@ The ALP has been outlined during a brainstorming in spring 2019
 
 A suggestion for a transport protocol to be used is given at [Transport via RTP](Transport-RTP-et-al)
 
+## Definition of the MOOs (Modes of Operation)
 
+At the WIKI Pages 
 
 
 
