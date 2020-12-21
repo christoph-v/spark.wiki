@@ -18,21 +18,5 @@ We found that fact at the WIKI pages [Operational Paradigm](Operational-Paradigm
 Now, when a model is contained in more than one scene instance, the model - and its contained Network Sensors - might act according to following modes of operation.
 
 
-{| class="wikitable"
-|+ style="caption-side:bottom; color:#e76700;"|Nahrungszusätze
-|-
-! style="color:green" | Fruits
-! style="color:red" | Fats
-|-
-|Orange
-|Butter
-|-
-|Brot
-|Torte
-|-
-|Apfel
-|Eis 
-|}
-
 
 ![Modes of Operation (MOOs)](https://github.com/christoph-v/spark/blob/master/wiki-resources/figures/Dynamic-Behaviour.jpg)
