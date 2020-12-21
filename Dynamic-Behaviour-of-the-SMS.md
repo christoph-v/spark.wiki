@@ -19,20 +19,20 @@ Now, when a model is contained in more than one scene instance, the model - and 
 
 
 {| class="wikitable"
+|+ style="caption-side:bottom; color:#e76700;"|Nahrungszusätze
 |-
-!Mode of Operation (MOO)
-!Description
-!Networking Behaviour 
+! style="color:green" | Fruits
+! style="color:red" | Fats
 |-
-|LOADED
-|Model has been loaded from the 3DWeb
-|no traffic
+|Orange
+|Butter
 |-
-|detached (initialized)
-|Model has been initialized or detached
-|no traffic
+|Brot
+|Torte
+|-
+|Apfel
+|Eis 
 |}
-
 
 
 ![Modes of Operation (MOOs)](https://github.com/christoph-v/spark/blob/master/wiki-resources/figures/Dynamic-Behaviour.jpg)
