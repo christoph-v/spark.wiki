@@ -11,7 +11,7 @@ A suggestion for a transport protocol to be used is given at [Transport via RTP]
 
 ## Definition of the MOOs (Modes of Operation)
 
-We found the fact that models can contain Network Sensors for the calulation of simulation relevant values (states and events for MIDAS - Multiuser Interactivity Driven Animation and Simulation) and for the purpose of exchanging those states and events among scene instances.
+We found the fact that models can contain Network Sensors for the calculation of simulation relevant values (states and events for MIDAS - Multiuser Interactivity Driven Animation and Simulation) and for the purpose of exchanging those states and events among scene instances.
 
 We found that fact at the WIKI pages [Operational Paradigm](Operational-Paradigm) and [Improved Operational Paradigm (MMF)](Operational-Paradigm-MMF).
 
