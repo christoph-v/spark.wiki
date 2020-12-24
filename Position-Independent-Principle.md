@@ -23,8 +23,8 @@ Depending on the used software, this might have the disadvantage, each camera mo
 In general, we can imagine three approaches:
 
 1. Approach "A": never mind the "offset"
-2. Approach "B": keep the "offset" small in relation the rmax by transforming the scene now and then
-3. Approach "C": keep the "offset" at "offset" := 0
+2. Approach "B": keep the "offset" small in relation the rmax by transforming the scene every now and then
+3. Approach "C": keep the "offset" strictly at "offset" := 0
 
 # Relation to Our Work here at S&P-ARK
 
