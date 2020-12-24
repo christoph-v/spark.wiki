@@ -12,6 +12,8 @@ Additionally, we would like to add the consideration that the assumption of some
 
 So let's try to collect the information in a picture:
 
+![Explanation of the Position Independent Principle](https://github.com/christoph-v/spark/blob/master/wiki-resources/figures/Position-Independent-Principle.jpg)
+
 # Relation to Our Work here at S&P-ARK
 
 Tbd.
