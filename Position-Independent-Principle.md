@@ -4,13 +4,13 @@ PhD Chris Thorne (see [this link](https://www.researchgate.net/profile/Chris_Tho
 
 ## Our Interpretation of the Position Independent Principle
 
-As PhD Thorne explains, the floating point precision decreases exponentially with the distance from the origin of a simulation / animation, if we assume, all the animation, simulation and graphics is calculated with respect to the common origin "O".
+As PhD Thorne explains, the floating point precision decreases exponentially with the distance from the origin of a simulation / animation, if we assume, all the animation, simulation and graphics are calculated with respect to the common origin "O".
 
-Additionally, we would like to add the consideration the assumption of some "external", "absolute", "independent", "master", "global" *) coordinate system being problematic with respect to nowadays philosophy of relativisic physics.
+Additionally, we would like to add the consideration that the assumption of some "external", "absolute", "independent", "master", "global" *) coordinate system being problematic with respect to nowadays philosophy of relativisic physics.
 
-- *) those words ("external", "absolute", "independent", "master", "global", ......) are more or less deprecated in modern physics
+> *) those words ("external", "absolute", "independent", "master", "global", ......) are more or less deprecated in modern physics
 
- 
+So let's try to collect the information in a picture:
 
 # Relation to Our Work here at S&P-ARK
 
