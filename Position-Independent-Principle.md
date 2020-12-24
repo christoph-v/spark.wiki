@@ -14,6 +14,18 @@ So let's try to collect the information in a picture:
 
 ![Explanation of the Position Independent Principle](https://github.com/christoph-v/spark/blob/master/wiki-resources/figures/Position-Independent-Principle.jpg)
 
+When we meditate the picture, then we can conclude that the available floating point precision will be a maximum, if we move the whole scene and the camera "C" into the origin "O", hence setting "offset" := 0.
+
+Depending on the used software, this might have the disadvantage, each camera move must be accompanied by a complete transformation of the whole scene *).
+
+> *) Some frameworks or game engines might reveal this as advantage, if the whole scene must be transformed anyway to be stored relative to the view frustum
+
+In general, we can imagine three approaches:
+
+1. Approach "A": never mind the "offset"
+2. Approach "B": keep the "offset" small in relation the rmax by transforming the scene now and then
+3. Approach "C": keep the "offset" at "offset" := 0
+
 # Relation to Our Work here at S&P-ARK
 
 Tbd.
