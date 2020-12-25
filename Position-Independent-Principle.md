@@ -26,7 +26,7 @@ In general, we can imagine three approaches:
 2. Approach "B": keep the "offset" small in relation the rmax by transforming the scene every now and then
 3. Approach "C": keep the "offset" strictly at "offset" := 0
 
-## Review by Chris Thorne, PhD - to be merged with the article
+## Review by Chris Thorne, PhD - copied from Facebook - to be merged with the article
 
 1. OK, you need to separate the variable resolution of digital space from relocating an equation. The principal says equations can be moved: change their absolute location - and still produce a valid result. More specifically this applies to equations that are positional closures.
 
