@@ -26,6 +26,16 @@ In general, we can imagine three approaches:
 2. Approach "B": keep the "offset" small in relation the rmax by transforming the scene every now and then
 3. Approach "C": keep the "offset" strictly at "offset" := 0
 
+## Review by Chris Thorne, PhD - to be merged with the article
+
+1. OK, you need to separate the variable resolution of digital space from relocating an equation. The principal says equations can be moved: change their absolute location - and still produce a valid result. More specifically this applies to equations that are positional closures.
+
+2. Position independence cann then be applied together with the observation that greater accuracy can be achieved by calculating closer to the origin. I.e. the two separate ideas are combined to achieve optimal accuracy that is invariant to the actual absolute location of the equation.
+
+3. This invariance is not achievable by conventional methods. It means, for example, jitter I'd minimized and invariant for the rendering calculation, for proximity and distance calculations, and physics, to name a few.
+
+4. Btw. the diagram is a good idea. Just keep in mind the variation in resolution and geometric error is linear but the variation in calculation accuracy becomes exponential with complexity of equation because of error propagation.
+
 # Relation to Our Work here at S&P-ARK
 
 Tbd.
