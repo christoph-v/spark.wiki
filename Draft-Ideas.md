@@ -41,3 +41,5 @@ According to the overview picture at [Operational Paradigm](Operational-Paradigm
 1. HNSI Related Topics (Concentration, Buffering, Routing, Scheduling, ......)
 2. NSI Related Topics (login, avatars, chat, voice chat, ......)
 3. Lower Layer Related Topics (server, application layer protocol, transport protocol, ......)
+
+[Temporal Positioning](Temporal-Positioning)
