@@ -44,8 +44,8 @@ The scene author (blue) is *not interested* to know all the details of the SNSI 
 
 # C. Conclusions from the Example (to be consolidated)
 
-1. Every Network Sensor implementation MUST employ a HNSI to connect the Network Sensors with the Network Sensor Infrastructure (in particular with the Network Connection(s)) for the *Operational Use Cases*
+1. Every Network Sensor implementation MUST employ a HNSI to connect the Network Sensors with the Network Sensor Infrastructure (in particular with the Network Connection(s)) for the *Model Specific Use Cases*
 2. The HNSI MUST be invisible outside the Network Sensor and the Network Sensor Infrastructure
 3. A Model Author MAY "bury" Network Sensors within his Model, which implies the SNSI and the HNSI are not affecting the "master scene"
 4. Every Network Sensor implementation MAY provide a CNSI that MUST then be forwarded by the model author and by the scene author to the "Scene Controller"
-5. Every Network Sensor implementation MUST provide a NSII that can be used by the "Scene Controller" for Maintenance Use Cases.
+5. Every Network Sensor implementation MUST provide a NSII that can be used by the "Scene Controller" for *Maintenance Use Cases* and for *Common Use Cases*.
