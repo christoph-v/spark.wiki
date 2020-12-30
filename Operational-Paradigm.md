@@ -4,11 +4,9 @@ A Network Sensor can be described as an X3D Node that can be used in X3D scenes 
 
 ## A.1. The Maintenance Use Cases
 
-1.a. Initialize and authorize the NetConnection, keep it alive
-
-1.b. Load, initialize, purge and unload avatars for the local user
-
-1.c. Load, initialize and unload avatars of the remote users
+1. a. Initialize and authorize the NetConnection, keep it alive
+1. b. Load, initialize, purge and unload avatars for the local user
+1. c. Load, initialize and unload avatars of the remote users
 
 1.d. Initialize static NSNs
 
