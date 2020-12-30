@@ -14,7 +14,7 @@ A Network Sensor can be described as an X3D Node that can be used in X3D scenes 
 
 1.e. Load, initialize, purge and unload dynamic models with embedded NSNs
 
-1.f. and so on
+1.z. and so on
 
 ## A.2. The Common Use Cases
 
@@ -24,7 +24,7 @@ A Network Sensor can be described as an X3D Node that can be used in X3D scenes 
 
 2.c. Chat, Voice Chat (both could be realized outside of the X3D scene or inside)
 
-2.d. and so on
+2.z. and so on
 
 ## A.3. The Model Specific Use Cases
 
@@ -36,7 +36,7 @@ A Network Sensor can be described as an X3D Node that can be used in X3D scenes 
 
 3.d. Customized Client Side Calculations
 
-3.e. and so on
+3.z. and so on
 
 Please refer to [This Slideset](https://github.com/christoph-v/spark/blob/master/3rd-party-input/SrrTrains-v0.01/TechnicalSummary/Sms3DWeb_20180610.pdf) for details.
 
