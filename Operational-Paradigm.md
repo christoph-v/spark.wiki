@@ -6,21 +6,21 @@ A Network Sensor can be described as an X3D Node that can be used in X3D scenes 
 ### 1.a. Initialize and authorize the NetConnection, keep it alive
 ### 1.b. Load, initialize, purge and unload avatars
 ### 1.c. Initialize static NSNs
-d. Load, initialize, purge and unload dynamic models with embedded NSNs
-1. z. and so on
+### 1.d. Load, initialize, purge and unload dynamic models with embedded NSNs
+### 1.z. and so on
 
 ## A.2. The Common Use Cases
-2. a. Movement of initialized avatars
-2. b. Gestures of avatars (w. or w./o. body tracking)
-2. c. Chat, Voice Chat (both could be realized outside of the X3D scene or inside)
-2. z. and so on
+### 2.a. Movement of initialized avatars
+### 2.b. Gestures of avatars (w. or w./o. body tracking)
+### 2.c. Chat, Voice Chat (both could be realized outside of the X3D scene or inside)
+### 2.z. and so on
 
 ## A.3. The Model Specific Use Cases
-3. a. Event Distribution
-3. b. Persistent Storage and Distribution of State
-3. c. Simple Server Side Calculations
-3. d. Customized Client Side Calculations
-3. z. and so on
+### 3.a. Event Distribution
+### 3.b. Persistent Storage and Distribution of State
+### 3.c. Simple Server Side Calculations
+### 3.d. Customized Client Side Calculations
+### 3.z. and so on
 
 Please refer to [This Slideset](https://github.com/christoph-v/spark/blob/master/3rd-party-input/SrrTrains-v0.01/TechnicalSummary/Sms3DWeb_20180610.pdf) for details.
 
