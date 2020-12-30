@@ -43,3 +43,5 @@ According to the overview picture at [Operational Paradigm](Operational-Paradigm
 3. Lower Layer Related Topics (server, application layer protocol, transport protocol, ......)
 
 ## 3. [Temporal Positioning](Temporal-Positioning)
+
+## 4. [Position Independent Principle](Position-Independent-Principle)
