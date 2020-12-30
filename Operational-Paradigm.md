@@ -3,9 +3,9 @@
 A Network Sensor can be described as an X3D Node that can be used in X3D scenes to achieve network connectivity for following *Use Cases*:
 
 ## A.1. The Maintenance Use Cases
-a. Initialize and authorize the NetConnection, keep it alive
-b. Load, initialize, purge and unload avatars
-c. Initialize static NSNs
+### 1.a. Initialize and authorize the NetConnection, keep it alive
+### 1.b. Load, initialize, purge and unload avatars
+### 1.c. Initialize static NSNs
 d. Load, initialize, purge and unload dynamic models with embedded NSNs
 1. z. and so on
 
