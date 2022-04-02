@@ -2,3 +2,5 @@ I had some ideas like supertemporal (like superposition, but in time), paratempo
 
 1. Supertemporal -- eternal. (Like superposition, see below)
 2. Paratemporal -- two times at same place
+
+I've been extending my ideas of time beyond doilies and clouds into stuff like Apollonian Gaskets, fractal circles, fractal spheres and algae.
