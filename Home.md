@@ -4,7 +4,7 @@ Welcome to the S&P-ARK WIKI.
 
 Actually, S&P-ARK is a [part of the DIGITS Project](https://github.com/christoph-v/digits), however, it is managed in a separate [repository of the S&P-ARK](https://github.com/christoph-v/spark).
 
-Recently, an own WIKI page has been introduced to explain the connection between DIGITS and S&P-ARK.
+Recently, an own WIKI page has been introduced to explain the [connection between DIGITS and S&P-ARK](https://github.com/christoph-v/spark/wiki/DIGITS).
 
 In the present WIKI we will try to explain some more involved topics of the S&P-ARK, which cannot be explained in the README.md at the root folder of the [repository of the S&P-ARK](https://github.com/christoph-v/spark).
 
