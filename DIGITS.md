@@ -6,4 +6,4 @@ DIGITS is rather a comprehensive set of ideas, so I decided to start with a simp
 
 The spelling "S&P-ARK" means also, it is a project of the "S&P Communication System", and it is an "ARK", according to other stories that are floating the Universe.
 
-Now, S&P-ARK starts with impementing ELSA - the "Experimental Login Server Application":
+Now, S&P-ARK starts with impementing ELSA - [the "Experimental Login Server Application"](https://github.com/christoph-v/spark/wiki/ELSA):
