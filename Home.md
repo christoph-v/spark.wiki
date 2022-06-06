@@ -26,6 +26,8 @@ In December 2020, we wrote down a **few thoughts about the potential possibility
 
 [Page: ALP - Dynamic Behaviour of the Session](Dynamic-Behaviour-of-the-SMS)
 
+In spring 2022, I decided to actually start with the S&P-ARK project. [Our first implementation is ELSA](https://github.com/christoph-v/spark/wiki/ELSA).
+
 Another page is a **kind of TO DO list**. Just writing down **some draft Ideas**
 
 [Page: Draft Ideas / Open Issues / Not yet planned](Draft-Ideas)
