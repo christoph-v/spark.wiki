@@ -1,6 +1,6 @@
 # S&P-ARK WIKI Home Page
 
-Welcome to the S&P-ARK WIKI.
+Welcome at the S&P-ARK WIKI.
 
 Actually, S&P-ARK is a [part of the DIGITS Project](https://github.com/christoph-v/digits), however, it is managed in a separate repository.
 
