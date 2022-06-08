@@ -14,7 +14,7 @@ However, nowadays the HTML content of the web pages is accompanied by many new s
 
 Nearly any information that can be expressed as digital data, can be exchanged via the Internet.
 
-Just one thing is still restricted to the gaming community and has not yet found the broad acceptance by the mainstream of Internet companies and Internet communities:
+Just **one thing is still restricted to the gaming community and has not yet found the broad acceptance by the mainstream of Internet companies and Internet communities**:
 
 - This is real time 3D computer graphics and, even better, virtual reality and mixed reality.
 
