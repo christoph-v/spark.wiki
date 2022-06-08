@@ -24,7 +24,7 @@ Another possible vision besides the “Enternet” would be the “3D Web”, wh
 
 **Metaphoric speech**:
 
-The “Enternet” and the “3D Web” would be two siblings, which would provide the most important building blocks for 3D Collaboration Services.
+The “Enternet” and the “3D Web” would be two siblings, which would provide the most important building blocks for Integrated 3D Collaboration Services.
 
 The “Enternet” would provide the basic 3D Multiuser functions (including the UI for the users and the connection to the IoT),
 
