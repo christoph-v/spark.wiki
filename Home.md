@@ -32,6 +32,10 @@ the “3D Web” would provide for efficient download of 3D resources and geogra
 
 Both should be “grown up together”, to be compatible to each other.
 
+# Latest Achievements
+
+In spring 2022, we decided to actually start the S&P-ARK project. [The very first step will be ELSA](https://github.com/christoph-v/spark/wiki/ELSA).
+
 # S&P-ARK WIKI Home Page
 
 Welcome at the S&P-ARK WIKI.
