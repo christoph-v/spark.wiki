@@ -36,9 +36,9 @@ Both should be “grown up together”, to be compatible to each other.
 
 Welcome at the S&P-ARK WIKI.
 
-Actually, S&P-ARK is a [part of the DIGITS Project](https://github.com/christoph-v/digits), however, it is managed in a separate repository.
+Actually, S&P-ARK is a [part of the DIGITS Project (which is rather a Vision than a Project)](https://github.com/christoph-v/digits), however, it is managed in a separate repository.
 
-Recently, an own WIKI page has been introduced to explain the [connection between DIGITS and S&P-ARK](https://github.com/christoph-v/spark/wiki/DIGITS).
+Recently, an own WIKI page has been introduced to better explain the [connection between DIGITS and S&P-ARK](https://github.com/christoph-v/spark/wiki/DIGITS).
 
 In the present WIKI we will try to explain some more involved topics of the S&P-ARK, which cannot be explained in the README.md at the root folder of the [repository of the S&P-ARK](https://github.com/christoph-v/spark).
 
@@ -60,7 +60,7 @@ In December 2020, we wrote down a **few thoughts about the potential possibility
 
 [Page: ALP - Dynamic Behaviour of the Session](Dynamic-Behaviour-of-the-SMS)
 
-In spring 2022, I decided to actually start with the S&P-ARK project. [Our first implementation will be ELSA](https://github.com/christoph-v/spark/wiki/ELSA).
+In spring 2022, we decided to actually start the S&P-ARK project. [The very first step will be ELSA](https://github.com/christoph-v/spark/wiki/ELSA).
 
 Another page is a **kind of TO DO list**. Just writing down **some draft Ideas**
 
