@@ -12,13 +12,13 @@ Nowadays, though many of the circumstances changed – financial, organizational
 
 However, nowadays the HTML content of the web pages is accompanied by many new services like streaming services for offline or online real time media (voice, music, video), by services for up- and download of arbitrary files and by peer to peer services for files, voice, music and video, as well as instant messages.
 
-Nearly any information that can be expressed as digital data, can be exchanged via the Internet.
+Nearly any information that can be expressed as digital data, can be exchanged via the Internet, so **the Internet is actually a vast Collaboration Tool for Humanity**.
 
 Just **one thing is still restricted to the gaming community and has not yet found the broad acceptance by the mainstream of Internet companies and Internet communities**:
 
 - This is real time 3D computer graphics and, even better, virtual reality and mixed reality.
 
-**With X3D / WebGL and WebXR**, all we hope is that the Internet once again changes its face and becomes a kind of “Enternet”, such to “enter” a greater – virtual – universe that helps us to cope with our original – real – universe.
+**With X3D / WebGL and WebXR**, all we hope is that the Internet once again changes its face and becomes a kind of “Enternet”, so to “enter” a greater – virtual – universe that helps us to cope with our original – real – universe.
 
 Another possible vision besides the “Enternet” would be the “3D Web”, which provides basic access to a broad variety of 3D resources and free geographic infrastructure.
 
