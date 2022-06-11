@@ -2,8 +2,8 @@
 
 ELSA will be the first actual implementation of the DIGITS / S&P-ARK / ALPES Project, together with the SOMA APP.
 
-ALPES = Application Layer Protocol, Experimental Setup
-SOMA = Simple OwnCloud Based Management of Associations
+- ALPES = Application Layer Protocol, Experimental Setup
+- SOMA = Simple OwnCloud Based Management of Associations
 
 ## Architecture
 
