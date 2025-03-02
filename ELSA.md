@@ -2,13 +2,15 @@
 
 ELSA will be the first actual implementation of the DIGITS / S&P-ARK / ALPES Project, together with the SOMA APP.
 
+>Note (2025-03-02): Currently, the DIGITS / S&P-ARK / ALPES project is in state "on hold"
+
 - ALPES = Application Layer Protocol, Experimental Setup
 - SOMA = Simple OwnCloud Based Management of Associations
 
 ## Architecture
 
 - We want to provide some APPs, written in HTML/CSS/JavaScript
-- The APPs shall be distributed by a file sharing software (we chose ownCloud - [https://owncloud.com](https://owncloud.com))
+- The APPs shall be distributed by a file sharing software (we chose Nextcloud - [https://nextcloud.com](https://nextcloud.com))
 - Access to the APPs shall be controlled by the file sharing software
 - The APPs shall be executed directly from the local disk drive, using your favorite Web Browser
 - They shall control data, audio and video peer connections (WebRTC based)
@@ -28,4 +30,4 @@ The first use cases to implement (follows an excerpt from the TODO List):
   - Create Second Use Case: Experimental Simple Chat (ESC)
   - Create Third Use Case: WebRTC Based Experimental Private Call (unicast)
 
-Puchberg, 2022-06-11
+Vienna, 2025-03-02
