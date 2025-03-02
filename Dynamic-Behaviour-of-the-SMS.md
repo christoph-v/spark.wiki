@@ -48,7 +48,7 @@ For some reason, the train is a REAL train. There's an RLE 2 (real life entity "
 
 ### Model 3 - Bob's Drone
 
-Bob's drone is easy to control. The state (position, velocity, direction, ......) is calculated at the Collabortion Server with simple server side calculations. The hardware follows the shared state in a stiff way.
+Bob's drone is easy to control. The state (position, velocity, direction, ......) is calculated at the Collaboration Server with simple server side calculations. The hardware follows the shared state in a stiff way.
 
 Alice and Charlie are not interested in Bob's drone - model 3 is detached in their scene instances.
 
