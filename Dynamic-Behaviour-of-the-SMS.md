@@ -20,7 +20,7 @@ Now, when a model is contained in more than one scene instance, the model - and 
 1. LOADED: the model has been loaded from the 3D Web (already http traffic, no exchange of states/events yet)
 2. Detached (Initialized): the model has been initialized or detached (no exchange of states/events)
 3. Attached (inactive): may receive states/events from the network. Does not react to the local user. Does not send
-4. Active: reacts to user input. Displays its state to the user. May send and/or receive network traffic
+4. Active: reacts to user input. Displays its state to the local user. May send and/or receive network traffic
 
 ## Examplification of the MOOs and of the SMS Architecture
 
