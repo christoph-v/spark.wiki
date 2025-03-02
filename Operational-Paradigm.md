@@ -11,7 +11,7 @@ A Network Sensor can be described as an X3D Node that can be used in X3D scenes 
 
 ## A.2. The Common Use Cases
 ### 2.a. Movement of initialized avatars
-### 2.b. Gestures of avatars (w. or w./o. body tracking)
+### 2.b. Gestures of avatars (w/ or w/o body tracking)
 ### 2.c. Chat, Voice Chat (both could be realized outside of the X3D scene or inside)
 ### 2.z. and so on
 
