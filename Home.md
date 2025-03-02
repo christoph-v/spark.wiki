@@ -22,7 +22,7 @@ In December 2020, we wrote down a **few thoughts about the potential possibility
 
 [Page: ALP - Dynamic Behaviour of the Session](Dynamic-Behaviour-of-the-SMS)
 
-In spring 2022, we decided to actually start the S&P-ARK project. [The very first step was considered to be ELSA](https://github.com/christoph-v/spark/wiki/ELSA).
+In spring 2022, we decided to actually start the S&P-ARK project. The very first step was considered to be [Page: ELSA](https://github.com/christoph-v/spark/wiki/ELSA).
 
 The page [Page: DIGITS](DIGITS) from June 2022 explains the connection between DIGITS and S&P-ARK.
 
