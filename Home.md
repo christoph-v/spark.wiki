@@ -2,7 +2,7 @@
 
 Welcome at the S&P-ARK WIKI.
 
-In the present WIKI we will try to explain some more involved topics of the S&P-ARK, which cannot be explained in the README.md at the root folder of the [repository of the S&P-ARK](https://github.com/christoph-v/spark).
+In the present WIKI, we will try to explain some more involved topics of the S&P-ARK, which cannot be explained in the README.md at the root folder of the [repository of the S&P-ARK](https://github.com/christoph-v/spark).
 
 Our first WIKI page **explains the "Operational Paradigm" of the Network Sensor**, as we think to understand it.
 
@@ -22,7 +22,7 @@ In December 2020, we wrote down a **few thoughts about the potential possibility
 
 [Page: ALP - Dynamic Behaviour of the Session](Dynamic-Behaviour-of-the-SMS)
 
-In spring 2022, we decided to actually start the S&P-ARK project. [The very first step will be ELSA](https://github.com/christoph-v/spark/wiki/ELSA).
+In spring 2022, we decided to actually start the S&P-ARK project. [The very first step was considered to be ELSA](https://github.com/christoph-v/spark/wiki/ELSA).
 
 The page [Page: DIGITS](DIGITS) from June 2022 explains the connection between DIGITS and S&P-ARK.
 
@@ -33,6 +33,7 @@ Another page is a **kind of TO DO list**. Just writing down **some draft Ideas**
 Two additional pages explain some additional ideas/concepts, which are NOT parts of the S&P-ARK, currently:
 
 > [Page: Position Independent Principle](Position-Independent-Principle)
+
 > [Page: Temporal Positioning](Temporal-Positioning)
 
 Have fun
