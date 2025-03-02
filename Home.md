@@ -24,11 +24,16 @@ In December 2020, we wrote down a **few thoughts about the potential possibility
 
 In spring 2022, we decided to actually start the S&P-ARK project. [The very first step will be ELSA](https://github.com/christoph-v/spark/wiki/ELSA).
 
-The page [Page: DIGITS](https://github.com/christoph-v/spark/wiki/DIGITS) from June 2022 explains the connection between DIGITS and S&P-ARK.
+The page [Page: DIGITS](DIGITS) from June 2022 explains the connection between DIGITS and S&P-ARK.
 
 Another page is a **kind of TO DO list**. Just writing down **some draft Ideas**
 
 [Page: Draft Ideas / Open Issues / Not yet planned](Draft-Ideas)
+
+Two additional pages explain some additional ideas/concepts, which are NOT parts of the S&P-ARK, currently:
+
+> [Page: Position Independent Principle](Position-Independent-Principle)
+> [Page: Temporal Positioning](Temporal-Positioning)
 
 Have fun
 
