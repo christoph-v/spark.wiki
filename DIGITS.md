@@ -9,3 +9,13 @@ DIGITS is rather a comprehensive set of ideas, so I decided to start with a simp
 The spelling "S&P-ARK" can also mean: it is a project within the "S&P Communication System", and it is an "ARK", according to other stories that are floating the Universe.
 
 Now, S&P-ARK will start [by implementing ELSA - the "Experimental Login Server Application"](https://github.com/christoph-v/spark/wiki/ELSA):
+
+# DIGITS in 2023
+
+Once again, I recognized these ideas were too big for me, on the other hand I did not find a possibility to put the work on someone else.
+
+Thus, I asked a friend of mine to found an association together with me. The founding and the startup of that associaion ([The Society](https://lc-soc-lc.or.at)) took and still takes precedence over the ALPES project.
+
+Hence, neither SOMA nor ELSA have been finished and the project is in state "on hold" since 2023-05-03
+
+Vienna, 2025-03-02
