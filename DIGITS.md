@@ -23,10 +23,12 @@ Hence, neither SOMA nor ELSA have been finished and the project is in state "on 
 Well, now when [The Society](https://lc-soc-lc.or.at) has been founded successfully, I asked the other members, whether they
 could imagine to test the first application of the [DIGITS/S&P-ARK/ALPES](https://github.com/christoph-v/spark) project.
 
-They did agree to this option. In particular, the envisioned application "Open Source Conferencing Tool" (OSC/AR) would
-realize a use case with a direct purpose at the [The Society](https://lc-soc-lc.or.at).
+They did agree to this option. In particular, the envisioned application
+["Open Source Conferencing Tool" (OSC/AR)](https://github.com/christoph-v/spark/wiki/Open-Source-Conferencing-Tool-(OSC-AR))
+would realize a use case with a direct purpose at the [The Society](https://lc-soc-lc.or.at).
 
-Therefore, I decided to start the implementation, at the [DIGITS/S&P-ARK/ALPES](https://github.com/christoph-v/spark) project,
-by 2025-03-20.
+Therefore, I decided to start the implementation of the
+["Open Source Conferencing Tool" (OSC/AR)](https://github.com/christoph-v/spark/wiki/Open-Source-Conferencing-Tool-(OSC-AR)),
+at the [DIGITS/S&P-ARK/ALPES](https://github.com/christoph-v/spark) project, by 2025-03-20.
 
 Vienna, 2025-03-29
