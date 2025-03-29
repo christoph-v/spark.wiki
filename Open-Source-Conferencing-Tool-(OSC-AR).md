@@ -1,7 +1,8 @@
 # Open Source Conferencing Tool (OSC/AR)
 
-When actually starting the preparations for the [DIGITS/S&P-ARK/ALPES](https://github.com/christoph-v/spark) project,
-I decided to focus on the implementation of an "Open Source Conferencing Tool" as a very first step.
+When restarting the preparations for the [DIGITS/S&P-ARK/ALPES](https://github.com/christoph-v/spark) project
+in spring of the year 2025, I decided to focus on the implementation of an "Open Source Conferencing Tool"
+as a very first step.
 
 So, about the date 2025-03-20, I drew following figure:
 
