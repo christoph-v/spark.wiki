@@ -23,7 +23,7 @@ Hence, neither SOMA nor ELSA have been finished and the project is in state "on 
 After The Society had been founded successfully, I asked the other members, whether they could imagine to test the first
 application of the DIGITS/S&P-ARK/ALPES project (besides other activities).
 
-They did agree to this option. In particular, the envisioned application "Open Source Conferencing Tool" (OSC/AR)
+They did agree to this option. In particular, the envisioned application ["Open Source Conferencing Tool" (OSC/AR/ELSA)](Open-Source-Conferencing-Tool-(OSC-AR)) 
 would realize a use case with a direct purpose at the The Society.
 
 This decision was done on 2025-03-20. It is documented on the project page of the project 006 of The Society:
