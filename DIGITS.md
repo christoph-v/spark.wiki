@@ -8,13 +8,15 @@ DIGITS is rather a comprehensive set of ideas, so I decided to start with a simp
 
 The spelling "S&P-ARK" can also mean: it is a project within the "S&P Communication System", and it is an "ARK", according to other stories that are floating the Universe.
 
-Now, S&P-ARK will start [by implementing ELSA - the "Experimental Login Server Application"](https://github.com/christoph-v/spark/wiki/ELSA):
+Now, S&P-ARK will start by implementing ELSA - the ["Experimental Login Server Application"](https://github.com/christoph-v/spark/wiki/ELSA):
 
 # DIGITS in 2023
 
 Once again, I recognized these ideas were still too big for me, on the other hand I did not find a possibility to put the work on someone else.
 
-Thus, I asked a friend of mine to found an association together with me. The founding and the startup of that association ([The Society](https://lc-soc-lc.or.at)) took and still takes precedence over the [DIGITS/S&P-ARK/ALPES](https://github.com/christoph-v/spark) project.
+Thus, I asked a friend of mine to found an association together with me. The founding and the startup of that association
+([The Society(external link)](https://lc-soc-lc.or.at)) took and still takes precedence over the
+[DIGITS/S&P-ARK/ALPES](https://github.com/christoph-v/spark/tree/master/ALPES) project.
 
 Hence, neither SOMA nor ELSA have been finished and the project is in state "on hold" since 2023-05-03
 
@@ -23,10 +25,11 @@ Hence, neither SOMA nor ELSA have been finished and the project is in state "on 
 After The Society had been founded successfully, I asked the other members, whether they could imagine to test the first
 application of the DIGITS/S&P-ARK/ALPES project (besides other activities).
 
-They did agree to this option. In particular, the envisioned application ["Open Source Conferencing Tool" (OSC/AR/ELSA)](Open-Source-Conferencing-Tool-(OSC-AR)) 
+They did agree to this option. In particular, the envisioned application
+["Open Source Conferencing Tool" (OSC/AR/ELSA)](Open-Source-Conferencing-Tool-(OSC-AR))
 would realize a use case with a direct purpose at the The Society.
 
 This decision was done on 2025-03-20. It is documented on the project page of the project 006 of The Society:
-[https://lc-soc-lc.or.at/project-006-feas-f/index.html](https://lc-soc-lc.or.at/project-006-feas-f/index.html).
+[https://lc-soc-lc.or.at/project-006-feas-f/index.html(external link)](https://lc-soc-lc.or.at/project-006-feas-f/index.html).
 
 Vienna, 2025-03-29
