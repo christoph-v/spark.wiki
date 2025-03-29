@@ -26,6 +26,10 @@ In spring 2022, we decided to actually start the S&P-ARK project. The very first
 
 The page [Page: DIGITS](DIGITS) from June 2022 explains the connection between DIGITS and S&P-ARK.
 
+
+
+The [Page: Open-Source-Conferencing-Tool-(OSC-AR)](Open-Source-Conferencing-Tool-(OSC-AR)) from March 2025 explains the very first substantial step that we would like to do for the S&P-ARK project.
+
 Another page is a **kind of TO DO list**. Just writing down **some draft Ideas**
 
 [Page: Draft Ideas / Open Issues / Not yet planned](Draft-Ideas)
