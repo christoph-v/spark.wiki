@@ -4,8 +4,13 @@ ELSA will be the first actual implementation of the DIGITS / S&P-ARK / ALPES Pro
 
 >Note (2025-03-02): Currently, the DIGITS / S&P-ARK / ALPES project is in state "on hold"
 
+>Note (2025-03-29): The DIGITS / S&P-ARK / ALPES project has been restarted by 2025-03-20. However, the SOMA APP
+>would consist of too many parts. Therefore, we are currently focussing on the
+>["Open Source Conferencing Tool (OSC/AR)"](https://github.com/christoph-v/spark/wiki/Open-Source-Conferencing-Tool-(OSC-AR))
+
 - ALPES = Application Layer Protocol, Experimental Setup
 - SOMA = Simple ClOud Based Management of Associations
+- OSC/AR = Open Source Conferencing Tool, Based on Application Router
 
 ## Architecture
 
@@ -30,4 +35,4 @@ The first use cases to implement (follows an excerpt from the TODO List):
   - Create Second Use Case: Experimental Simple Chat (ESC)
   - Create Third Use Case: WebRTC Based Experimental Private Call (unicast)
 
-Vienna, 2025-03-02
+Vienna, 2025-03-29
