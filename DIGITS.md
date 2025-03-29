@@ -14,7 +14,7 @@ Now, S&P-ARK will start [by implementing ELSA - the "Experimental Login Server A
 
 Once again, I recognized these ideas were still too big for me, on the other hand I did not find a possibility to put the work on someone else.
 
-Thus, I asked a friend of mine to found an association together with me. The founding and the startup of that associaion ([The Society](https://lc-soc-lc.or.at)) took and still takes precedence over the [DIGITS/S&P-ARK/ALPES](https://github.com/christoph-v/spark) project.
+Thus, I asked a friend of mine to found an association together with me. The founding and the startup of that association ([The Society](https://lc-soc-lc.or.at)) took and still takes precedence over the [DIGITS/S&P-ARK/ALPES](https://github.com/christoph-v/spark) project.
 
 Hence, neither SOMA nor ELSA have been finished and the project is in state "on hold" since 2023-05-03
 
