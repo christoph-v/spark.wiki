@@ -8,6 +8,8 @@ ELSA will be the first actual implementation of the DIGITS / S&P-ARK / ALPES Pro
 >would consist of too many parts. Therefore, we are currently focussing on the
 >["Open Source Conferencing Tool (OSC/AR)"](https://github.com/christoph-v/spark/wiki/Open-Source-Conferencing-Tool-(OSC-AR))
 
+>Note (2025-03-29): The architecture of ELSA that we finally will choose, might diverge from the description below
+
 - ALPES = Application Layer Protocol, Experimental Setup
 - SOMA = Simple ClOud Based Management of Associations
 - OSC/AR = Open Source Conferencing Tool, Based on Application Router
